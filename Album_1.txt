@@ -1,0 +1,36 @@
+---------------Album de Musica-----------------------
+Artista:
+breaking benjamin 
+Album:
+faded
+Ano estreno:
+2008 
+Npistas:
+12 
+
+Artista:
+the doors
+Album:
+strumble
+Ano estreno:
+2009 
+Npistas:
+12 
+
+Artista:
+Alex Yamark 
+Album:
+stranger
+Ano estreno:
+2015 
+Npistas:
+2 
+
+Artista:
+Siames
+Album:
+all the best
+Ano estreno:
+2019 
+NoPistas:
+12 
